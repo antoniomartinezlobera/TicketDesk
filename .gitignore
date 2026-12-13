@@ -1,0 +1,13 @@
+target/
+.settings/
+.classpath
+.project
+.idea/
+*.iml
+.DS_Store
+.env
+*.local.properties
+*.log
+.env.*
+local.properties
+credentials.properties
